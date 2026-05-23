@@ -43,19 +43,19 @@ The project uses the following portfolio metrics:
 
 ### Portfolio Dashboard
 
-![Portfolio Dashboard](images/portfolio_dashboard.png)
+![Portfolio Dashboard](Images/portfolio_dashboard.png)
 
 ### Investment Plan
 
-![Investment Plan](images/investment_plan.png)
+![Investment Plan](Images/investment_plan.png)
 
 ### Risk-Return CV Analysis
 
-![Risk-Return CV Analysis](images/risk_return_cv_analysis.png)
+![Risk-Return CV Analysis](Images/risk_return_cv_analysis.png)
 
 ### Portfolio Allocation
 
-![Portfolio Allocation](images/portfolio_allocation.png)
+![Portfolio Allocation](Images/portfolio_allocation.png)
 
 ## Key Learning Outcomes
 
